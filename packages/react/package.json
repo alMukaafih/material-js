@@ -248,8 +248,6 @@
   },
   "scripts": {
     "build": "vp pack",
-    "dev": "vp pack --watch",
-    "test": "vp test",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "pnpm run build"
   },

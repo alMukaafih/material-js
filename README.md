@@ -23,8 +23,6 @@ pnpm typecheck
 
 `pnpm build` runs `scripts/generate.ts`, which scans `node_modules/@material/web` and writes a `.tsx` wrapper per component into `packages/*/src`. Those files are auto-generated, so don't edit them by hand.
 
-Per package, `pnpm dev` rebuilds on change and `pnpm play` starts a Vite dev server.
-
 ## License
 
 MIT
