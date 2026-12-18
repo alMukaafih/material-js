@@ -1,7 +1,16 @@
 {
-  "name": "@material-js/solidjs",
+  "name": "@material-js/solid",
   "version": "1.0.0",
-  "description": "Material solidjs components",
+  "description": "SolidJS wrappers for Material Web (@material/web) components",
+  "keywords": [
+    "material",
+    "material-design",
+    "material-web",
+    "md3",
+    "solid",
+    "solidjs",
+    "web-components"
+  ],
   "homepage": "https://github.com/alMukaafih/material-js#readme",
   "bugs": {
     "url": "https://github.com/alMukaafih/material-js/issues"
@@ -11,7 +20,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/alMukaafih/material-js.git",
-    "directory": "packages/solidjs"
+    "directory": "packages/solid"
   },
   "files": [
     "dist"

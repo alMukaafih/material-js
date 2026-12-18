@@ -61,7 +61,7 @@ export function ${comp}(props: ${comp}Props) {
 
 const config = [
   ["packages/react/src", reactTemplate],
-  ["packages/solidjs/src", solidJsTemplate],
+  ["packages/solid/src", solidJsTemplate],
 ] as const;
 
 function run(dir: string) {
