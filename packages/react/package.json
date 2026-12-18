@@ -1,0 +1,263 @@
+{
+  "name": "@material-js/react",
+  "version": "1.0.0",
+  "description": "Material react components",
+  "homepage": "https://github.com/alMukaafih/material-js#readme",
+  "bugs": {
+    "url": "https://github.com/alMukaafih/material-js/issues"
+  },
+  "license": "MIT",
+  "author": "alMukaafih <almukaafih@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alMukaafih/material-js.git",
+    "directory": "packages/react"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    "./badge": {
+      "types": "./dist/badge/badge.d.ts",
+      "default": "./dist/badge/badge.js"
+    },
+    "./elevated-button": {
+      "types": "./dist/button/elevated-button.d.ts",
+      "default": "./dist/button/elevated-button.js"
+    },
+    "./filled-button": {
+      "types": "./dist/button/filled-button.d.ts",
+      "default": "./dist/button/filled-button.js"
+    },
+    "./filled-tonal-button": {
+      "types": "./dist/button/filled-tonal-button.d.ts",
+      "default": "./dist/button/filled-tonal-button.js"
+    },
+    "./outlined-button": {
+      "types": "./dist/button/outlined-button.d.ts",
+      "default": "./dist/button/outlined-button.js"
+    },
+    "./text-button": {
+      "types": "./dist/button/text-button.d.ts",
+      "default": "./dist/button/text-button.js"
+    },
+    "./elevated-card": {
+      "types": "./dist/card/elevated-card.d.ts",
+      "default": "./dist/card/elevated-card.js"
+    },
+    "./filled-card": {
+      "types": "./dist/card/filled-card.d.ts",
+      "default": "./dist/card/filled-card.js"
+    },
+    "./outlined-card": {
+      "types": "./dist/card/outlined-card.d.ts",
+      "default": "./dist/card/outlined-card.js"
+    },
+    "./checkbox": {
+      "types": "./dist/checkbox/checkbox.d.ts",
+      "default": "./dist/checkbox/checkbox.js"
+    },
+    "./assist-chip": {
+      "types": "./dist/chips/assist-chip.d.ts",
+      "default": "./dist/chips/assist-chip.js"
+    },
+    "./chip-set": {
+      "types": "./dist/chips/chip-set.d.ts",
+      "default": "./dist/chips/chip-set.js"
+    },
+    "./filter-chip": {
+      "types": "./dist/chips/filter-chip.d.ts",
+      "default": "./dist/chips/filter-chip.js"
+    },
+    "./input-chip": {
+      "types": "./dist/chips/input-chip.d.ts",
+      "default": "./dist/chips/input-chip.js"
+    },
+    "./suggestion-chip": {
+      "types": "./dist/chips/suggestion-chip.d.ts",
+      "default": "./dist/chips/suggestion-chip.js"
+    },
+    "./dialog": {
+      "types": "./dist/dialog/dialog.d.ts",
+      "default": "./dist/dialog/dialog.js"
+    },
+    "./divider": {
+      "types": "./dist/divider/divider.d.ts",
+      "default": "./dist/divider/divider.js"
+    },
+    "./elevation": {
+      "types": "./dist/elevation/elevation.d.ts",
+      "default": "./dist/elevation/elevation.js"
+    },
+    "./branded-fab": {
+      "types": "./dist/fab/branded-fab.d.ts",
+      "default": "./dist/fab/branded-fab.js"
+    },
+    "./fab": {
+      "types": "./dist/fab/fab.d.ts",
+      "default": "./dist/fab/fab.js"
+    },
+    "./filled-field": {
+      "types": "./dist/field/filled-field.d.ts",
+      "default": "./dist/field/filled-field.js"
+    },
+    "./outlined-field": {
+      "types": "./dist/field/outlined-field.d.ts",
+      "default": "./dist/field/outlined-field.js"
+    },
+    "./focus-ring": {
+      "types": "./dist/focus/focus-ring.d.ts",
+      "default": "./dist/focus/focus-ring.js"
+    },
+    "./icon": {
+      "types": "./dist/icon/icon.d.ts",
+      "default": "./dist/icon/icon.js"
+    },
+    "./filled-icon-button": {
+      "types": "./dist/iconbutton/filled-icon-button.d.ts",
+      "default": "./dist/iconbutton/filled-icon-button.js"
+    },
+    "./filled-tonal-icon-button": {
+      "types": "./dist/iconbutton/filled-tonal-icon-button.d.ts",
+      "default": "./dist/iconbutton/filled-tonal-icon-button.js"
+    },
+    "./icon-button": {
+      "types": "./dist/iconbutton/icon-button.d.ts",
+      "default": "./dist/iconbutton/icon-button.js"
+    },
+    "./outlined-icon-button": {
+      "types": "./dist/iconbutton/outlined-icon-button.d.ts",
+      "default": "./dist/iconbutton/outlined-icon-button.js"
+    },
+    "./item": {
+      "types": "./dist/item/item.d.ts",
+      "default": "./dist/item/item.js"
+    },
+    "./list": {
+      "types": "./dist/list/list.d.ts",
+      "default": "./dist/list/list.js"
+    },
+    "./list-item": {
+      "types": "./dist/list/list-item.d.ts",
+      "default": "./dist/list/list-item.js"
+    },
+    "./menu": {
+      "types": "./dist/menu/menu.d.ts",
+      "default": "./dist/menu/menu.js"
+    },
+    "./menu-item": {
+      "types": "./dist/menu/menu-item.d.ts",
+      "default": "./dist/menu/menu-item.js"
+    },
+    "./sub-menu": {
+      "types": "./dist/menu/sub-menu.d.ts",
+      "default": "./dist/menu/sub-menu.js"
+    },
+    "./navigation-bar": {
+      "types": "./dist/navigationbar/navigation-bar.d.ts",
+      "default": "./dist/navigationbar/navigation-bar.js"
+    },
+    "./navigation-drawer": {
+      "types": "./dist/navigationdrawer/navigation-drawer.d.ts",
+      "default": "./dist/navigationdrawer/navigation-drawer.js"
+    },
+    "./navigation-drawer-modal": {
+      "types": "./dist/navigationdrawer/navigation-drawer-modal.d.ts",
+      "default": "./dist/navigationdrawer/navigation-drawer-modal.js"
+    },
+    "./navigation-tab": {
+      "types": "./dist/navigationtab/navigation-tab.d.ts",
+      "default": "./dist/navigationtab/navigation-tab.js"
+    },
+    "./circular-progress": {
+      "types": "./dist/progress/circular-progress.d.ts",
+      "default": "./dist/progress/circular-progress.js"
+    },
+    "./linear-progress": {
+      "types": "./dist/progress/linear-progress.d.ts",
+      "default": "./dist/progress/linear-progress.js"
+    },
+    "./radio": {
+      "types": "./dist/radio/radio.d.ts",
+      "default": "./dist/radio/radio.js"
+    },
+    "./ripple": {
+      "types": "./dist/ripple/ripple.d.ts",
+      "default": "./dist/ripple/ripple.js"
+    },
+    "./outlined-segmented-button": {
+      "types": "./dist/segmentedbutton/outlined-segmented-button.d.ts",
+      "default": "./dist/segmentedbutton/outlined-segmented-button.js"
+    },
+    "./outlined-segmented-button-set": {
+      "types": "./dist/segmentedbuttonset/outlined-segmented-button-set.d.ts",
+      "default": "./dist/segmentedbuttonset/outlined-segmented-button-set.js"
+    },
+    "./filled-select": {
+      "types": "./dist/select/filled-select.d.ts",
+      "default": "./dist/select/filled-select.js"
+    },
+    "./outlined-select": {
+      "types": "./dist/select/outlined-select.d.ts",
+      "default": "./dist/select/outlined-select.js"
+    },
+    "./select-option": {
+      "types": "./dist/select/select-option.d.ts",
+      "default": "./dist/select/select-option.js"
+    },
+    "./slider": {
+      "types": "./dist/slider/slider.d.ts",
+      "default": "./dist/slider/slider.js"
+    },
+    "./switch": {
+      "types": "./dist/switch/switch.d.ts",
+      "default": "./dist/switch/switch.js"
+    },
+    "./primary-tab": {
+      "types": "./dist/tabs/primary-tab.d.ts",
+      "default": "./dist/tabs/primary-tab.js"
+    },
+    "./secondary-tab": {
+      "types": "./dist/tabs/secondary-tab.d.ts",
+      "default": "./dist/tabs/secondary-tab.js"
+    },
+    "./tabs": {
+      "types": "./dist/tabs/tabs.d.ts",
+      "default": "./dist/tabs/tabs.js"
+    },
+    "./filled-text-field": {
+      "types": "./dist/textfield/filled-text-field.d.ts",
+      "default": "./dist/textfield/filled-text-field.js"
+    },
+    "./outlined-text-field": {
+      "types": "./dist/textfield/outlined-text-field.d.ts",
+      "default": "./dist/textfield/outlined-text-field.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "play": "vp dev",
+    "test": "vp test",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "@material/web": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
